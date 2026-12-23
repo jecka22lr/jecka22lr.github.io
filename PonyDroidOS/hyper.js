@@ -8,7 +8,7 @@
   var fold = el('div', 'fold'), top = el('i', 't'), bot = el('i', 'b'); fold.append(top, bot); document.body.appendChild(fold);
   // the paper strip Japanese books and magazines wear, down the right side
   var obi = el('div', 'obi'); obi.lang = 'ja'; obi.setAttribute('aria-hidden', 'true'); obi.appendChild(el('span', '', 'パカッと開くアンドロイド十一★'.repeat(6))); lock.appendChild(obi);
-  var JP = { what: 'これは何', themes: '着せ替え', outside: '背面液晶', apps: '全部キーで', works: '動く?', ask: '質問', get: 'もうすぐ', help: '手伝って', thanks: 'ありがとう' };
+  var JP = { what: 'これは何', themes: '着せ替え', outside: '背面液晶', apps: '全部キーで', works: '動く?', ask: '質問', get: 'できたよ', help: '手伝って', thanks: 'ありがとう' };
   Object.keys(JP).forEach(function (k) { var j = el('span', 'jp', JP[k]); j.lang = 'ja'; j.setAttribute('aria-hidden', 'true'); $(k).appendChild(j); });
   var chop = el('span', 'chop'); chop.setAttribute('aria-hidden', 'true'); h1.appendChild(chop);
 

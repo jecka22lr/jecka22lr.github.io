@@ -6,6 +6,13 @@
 <description>Updates about PonyDroidOS R for the Kyocera KYF42</description>
 <language>en</language>
 <item>
+<title>Prerelease 1 is out</title>
+<link>https://github.com/jecka22lr/PonyDroidOS/releases/tag/prerelease-1</link>
+<guid isPermaLink="false">2026-12-23-Prerelease 1</guid>
+<pubDate>Wed, 23 Dec 2026 22:00:00 +0000</pubDate>
+<description>The first public build of PonyDroidOS R for the Kyocera KYF42, for testers. Installing it erases the phone, so read the installation steps and make a full copy of the phone's memory first. The code is public too.</description>
+</item>
+<item>
 <title>Pony Conky</title>
 <link>https://jecka22lr.github.io/PonyDroidOS/</link>
 <guid isPermaLink="false">2026-12-22-Pony Conky</guid>
