@@ -121,3 +121,5 @@ dialog .t{padding:13px 16px;font-size:21px;background:linear-gradient(#66696e,#2
 .parade{margin:22px 0 -6px}.rooted p.parade{display:flex;gap:clamp(4px,1.4vw,18px);max-width:none}.parade .one{flex:0 1 84px}.parade .one img{width:100%}
 @media (max-width:820px){.shiny{right:auto;left:0;top:63vh}.shiny img{width:44vw}}
 @media (max-width:820px){#panel{width:80em}}
+/* narrow phones: both buttons stay on one line, above the slider */
+@media (max-width:440px){.lock .go{display:flex;flex-wrap:nowrap}.lock .go .btn{padding-left:12px;padding-right:12px;white-space:nowrap;font-size:16px}}
