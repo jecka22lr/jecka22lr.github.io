@@ -40,7 +40,11 @@
   function say(t) { var o = $('toast'); o.textContent = t; o.classList.add('on'); clearTimeout(say.t); say.t = setTimeout(function () { o.classList.remove('on'); }, 2600); }
   function let_go() { if (tab.value >= 92) { tab.value = 100; dusk(1); if (!box.open) box.showModal(); } else home(); }
   tab.addEventListener('pointerdown', function () { cancelAnimationFrame(back); }); tab.addEventListener('input', function () { dusk(tab.value / 100); if (tab.value >= 100 && !tab.matches(':active')) let_go(); }); tab.addEventListener('change', function () { if (tab.matches(':focus-visible') && tab.value < 92) return; let_go(); });
-  tab.addEventListener('keydown', function (e) { if (e.key === 'Enter') { tab.value = 100; let_go(); } });
+  tab.addEventListener('keydown', function (e) { if (e.key === 'Enter') { tab.value = 100; let_go(); }
+    // a phone's d-pad has to get past the slider: up and down leave it, left and right move it in big steps
+    else if (e.key === 'ArrowDown') { e.preventDefault(); tab.blur(); scrollBy(0, innerHeight * .75); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); document.querySelector('.lock .go a').focus(); }
+    else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); tab.value = +tab.value + (e.key === 'ArrowRight' ? 12 : -12); dusk(tab.value / 100); if (tab.value >= 100) let_go(); } });
   function root(on, quiet) { html.classList.toggle('rooted', on); $('sign').textContent = on ? '#' : '$'; dusk(on ? 1 : 0); try { on ? sessionStorage.setItem('root', 1) : sessionStorage.removeItem('root'); } catch (e) { } if (on && !quiet) { say('PonyDroidOS R has been granted superuser permissions'); burst(KAO, W / 2, H * .75, 16); } if (!on) home(); }
   var done = false; $('yes').onclick = function () { done = true; box.close(); root(true); }; $('nope').onclick = function () { box.close(); }; box.addEventListener('close', function () { if (!done) { home(); say('Denied. (´・ω・`)'); } done = false; }); $('unroot').onclick = function () { root(false); };
 

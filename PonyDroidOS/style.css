@@ -128,3 +128,4 @@ dialog .t{padding:13px 16px;font-size:21px;background:linear-gradient(#66696e,#2
 .lock{height:auto;min-height:max(560px,100vh);min-height:max(560px,100svh)}
 .lock .face{position:relative;top:auto;padding-top:calc(36px + 6vh);padding-bottom:calc(7vh + 104px)}
 .rooted .lock .face{padding-bottom:calc(7vh + 72px)}.back{white-space:nowrap}
+main a:not(.btn),footer a{color:inherit}
