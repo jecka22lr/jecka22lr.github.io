@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+<channel>
+<title>PonyDroidOS news</title>
+<link>https://jecka22lr.github.io/PonyDroidOS/</link>
+<description>Updates about PonyDroidOS R for the Kyocera KYF42</description>
+<language>en</language>
+<item>
+<title>Pony Conky</title>
+<link>https://jecka22lr.github.io/PonyDroidOS/</link>
+<guid isPermaLink="false">2026-12-22-Pony Conky</guid>
+<pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
+<description>A home screen widget that shows what the phone is doing: battery, memory, network and time. Pick a ready-made one or build your own.</description>
+</item>
+<item>
+<title>Meet EquestrianT9</title>
+<link>https://jecka22lr.github.io/PonyDroidOS/</link>
+<guid isPermaLink="false">2026-12-22-Meet EquestrianT9</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<description>There is a new keyboard. It types words with one press per letter, has a page with every emoji sorted and searchable by name, and it follows your theme. It is based on Traditional T9 by Dimo Karaivanov and contributors.</description>
+</item>
+<item>
+<title>First VoLTE call</title>
+<link>https://jecka22lr.github.io/PonyDroidOS/</link>
+<guid isPermaLink="false">2026-12-22-First VoLTE call</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<description>The KYF42 made its first 4G voice call on PonyDroidOS, with clear sound and working keypad tones. It has been tested on one network so far. Wi-Fi calling is still to come.</description>
+</item>
+<item>
+<title>New Clock, Calendar and Recorder</title>
+<link>https://jecka22lr.github.io/PonyDroidOS/</link>
+<guid isPermaLink="false">2026-12-22-New Clock, Calendar and Recorder</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<description>Three new apps made for the keypad. Every action has its own key, shown in the same bar at the bottom.</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,44 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later. "Flip it": the page folds shut like the phone and opens again in hyperflip. Same yellow, grey and black, cut hard.
+   Everything here hangs on .hyper, set by hyper.js. Without it the page is the calm one. */
+.bar .stat .flipkey{font:700 14px var(--sans);height:26px;border:0;border-radius:6px;padding:0 12px;background:var(--cap);color:#17181a;box-shadow:inset 0 1px 0 #fffbe0,0 0 0 1px #5a4100}
+.bar .stat button{height:26px;display:block;padding:0 12px}.stat{align-items:center}
+/* the lid */
+.fold{position:fixed;inset:0;z-index:50;pointer-events:none;visibility:hidden}.fold i{position:absolute;left:0;right:0;height:50.2%;background:linear-gradient(100deg,#6b6e73,#2c2e31 12%,#1a1b1d 60%,#0c0c0d 92%,#4a4c50)}
+.fold .t{top:0;transform-origin:top;border-bottom:9px solid #8d9195}.fold .b{bottom:0;transform-origin:bottom;border-top:9px solid #0a0a0b}
+.hyper section{border:0;box-shadow:none}.hyper body{background:#c6c9cc}.hyper.rooted body{background:#1b1c1e}
+
+/* front: one line of type as wide as the window, chopped on the beat */
+.hyper .lock{background:#ffd21f}.hyper .clock{display:none}.hyper .face{top:calc(36px + 3vh);padding:0 3vw;text-shadow:none}
+.hyper .face h1{position:relative;height:38vh;margin:0;letter-spacing:-.06em;font-size:clamp(46px,min(11.4vw,18vh),220px);line-height:.84;max-width:none;text-wrap:balance}
+.hyper .face h1.cut>span:not(.chop){opacity:0}.chop{display:none}
+.hyper .chop{display:block;position:absolute;left:0;top:0;white-space:nowrap;transform-origin:0 0;font:700 38vh/.98 var(--sans);letter-spacing:-.07em;color:#17181a}.hyper .face h1:not(.cut) .chop{display:none}
+.hyper .lock[data-c="1"] #field{filter:grayscale(1) contrast(1.5)}.hyper .lock[data-c="2"] #field{filter:invert(1) hue-rotate(180deg)}.hyper .lock[data-c="3"] #field{filter:contrast(1.4) saturate(1.3)}
+.hyper .lock[data-c="2"] .face,.hyper .lock[data-c="2"] .chop{color:#ffd21f}.hyper .lock[data-c="2"] .btn{color:#17181a}
+.hyper .sub{font-weight:700;background:#17181a;color:#fff;display:inline-block;padding:4px 12px;max-width:none}
+.stk{position:absolute;z-index:1;left:0;top:0;pointer-events:none}
+
+/* sections: flat plates, each heading as wide as it can be */
+.hyper h2{font-size:clamp(46px,10.4vw,170px);line-height:.86;letter-spacing:-.065em;max-width:none;text-shadow:none;transform-origin:0 60%}
+.hyper .wrap{max-width:1500px}.hyper .what{background:var(--ink);color:#fff}.hyper .what h2{color:var(--lit)}.hyper .what .big,.hyper .what dd,.hyper .what dt{color:#fff;text-shadow:none}.hyper.rooted .what{background:#000}
+.hyper .apps{background:#ffd21f}.hyper .apps h2,.hyper.rooted .apps h2{color:#17181a}.hyper .works{background:#17181a;color:#fff}.hyper .works h2{color:#fff}.hyper .works dd{color:#d5d7d9;text-shadow:none}.hyper .works dt{text-shadow:none}
+.hyper .list li:nth-child(odd){margin-right:9%}.hyper .list li:nth-child(even){margin-left:9%}.hyper .list,.hyper .qa{border-radius:0;box-shadow:none;overflow:visible}.hyper .list li{border:0;margin-bottom:10px;box-shadow:0 0 0 3px #17181a;background:#fff}.hyper .list b{font-weight:700;letter-spacing:-.04em;font-size:clamp(28px,4vw,56px);color:#17181a}.hyper .list li{color:#17181a;text-shadow:none}
+.hyper .list li:hover,.hyper .list li:focus{background:#17181a;color:#fff;text-shadow:none}.hyper .list li:hover b,.hyper .list li:focus b{color:var(--lit)}
+@media (max-width:820px){.hyper .face h1{height:31vh;font-size:clamp(44px,15vw,90px)}.hyper .chop{font-size:31vh}.hyper .list li:nth-child(n){margin-left:0;margin-right:0}.bar .stat time{display:none}}
+.hyper .face,.hyper body{transition:none}.hyper .lock[data-c="2"] #field{filter:grayscale(1) invert(1) contrast(1.6)}
+/* Japanese side: the strip, vertical words behind the sections */
+.obi,.jp,.hyper .chop{font-family:Droid,var(--kao)}
+.obi,.jp{display:none}.hyper .obi{display:block;position:absolute;right:0;top:36px;bottom:0;width:clamp(44px,5.4vw,84px);overflow:hidden;background:#17181a;color:var(--lit);font-size:clamp(34px,4.4vw,68px);line-height:clamp(44px,5.4vw,84px);font-weight:900}.obi span{display:block;writing-mode:vertical-rl;letter-spacing:0;white-space:nowrap}
+.hyper .lock[data-c="2"] .obi{background:var(--lit);color:#17181a}
+.hyper section{position:relative;overflow:hidden}.hyper section:not(.lock)>.wrap{position:relative;z-index:1}
+.hyper .jp{display:block;position:absolute;right:1vw;top:40px;writing-mode:vertical-rl;font-size:clamp(90px,15vw,230px);line-height:1;font-weight:900;white-space:nowrap;color:transparent;-webkit-text-stroke:2px currentColor;-webkit-text-stroke-color:rgba(128,122,96,.45);pointer-events:none}
+.bar button{white-space:nowrap}@media (max-width:820px){#pull span{display:none}.hyper .obi{width:34px;font-size:26px;line-height:34px}.hyper .face{padding-right:44px}}
+/* rooted and hyper at once: the night is dark, so the type is lit; in the inverted bar it is the other way round */
+.hyper .face{padding-right:calc(5.4vw + 26px)}.hyper.rooted .chop,.hyper.rooted .face h1{color:var(--lit)}.hyper.rooted .lock{background:#0a0a0b}
+.hyper.rooted .lock[data-c="2"] .chop,.hyper.rooted .lock[data-c="2"] .face h1{color:#17181a}.hyper.rooted .lock[data-c="1"] .chop,.hyper.rooted .lock[data-c="1"] .face h1{color:#fff}
+.stk.a img{width:clamp(240px,30vw,460px);height:auto;image-rendering:pixelated}.hyper .shiny{display:none}
+.hyper .sub{max-width:min(31em,54vw)}@media (max-width:820px){.hyper .sub{max-width:none}}
+/* the section links need more room; below that they are in the menu */
+.top a{white-space:nowrap}@media (max-width:1240px){.hyper .top{display:none}}
+/* the slider and the way back are centred in the space the Japanese strip leaves */
+.hyper{--strip:clamp(44px,5.4vw,84px)}@media (max-width:820px){.hyper{--strip:34px}}
+.hyper .slide,.hyper .back{left:calc(50% - var(--strip) / 2)}.hyper .slide{width:min(560px,calc(100% - var(--strip) - 40px))}

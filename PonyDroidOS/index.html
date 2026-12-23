@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PonyDroidOS R: Android 11 for the KYF42</title>
+<meta name="description" content="Android 11 for the Kyocera GRATINA KYF42 flip phone, made for the keypad.">
+<link rel="icon" href="favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="PonyDroidOS news" href="feed.xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="hyper.css">
+<script>document.documentElement.classList.add('hyper')</script>
+</head>
+<body>
+<header class="bar" id="bar">
+  <button id="pull" aria-expanded="false" aria-controls="shade"><img src="img/pony.svg" alt="" width="13" height="20"><span>PonyDroidOS R</span><i aria-hidden="true"></i>Menu</button>
+  <nav class="top" aria-label="Sections"><a href="#what">What it is</a><a href="#outside">Outer screen</a><a href="#themes">Themes</a><a href="#apps">Apps</a><a href="#works">What works</a><a href="#ask">Questions</a><a href="#get">Download</a></nav>
+  <span class="stat"><button class="flipkey" id="flip" aria-pressed="true">Calm down</button><b id="sign">$</b><time id="tick">12:00</time></span>
+</header>
+<div class="shade" id="shade" hidden>
+  <nav aria-label="Main"><a href="#what">What it is</a><a href="#outside">Outer screen</a><a href="#themes">Themes</a><a href="#apps">Apps</a><a href="#works">What works</a><a href="#ask">Questions</a><a href="#get">Download</a><a href="#help">Help out</a><a href="#thanks">Credits</a><a href="https://ko-fi.com/jecka22lr">Ko-fi</a><a href="https://github.com/jecka22lr">GitHub</a></nav>
+  <p class="head">Notifications</p>
+  <ul><li><b>Pony Conky</b>A home screen widget that shows what the phone is doing. 15 themes, or make your own.</li><li><b>Meet EquestrianT9</b>A new keyboard, with one press per letter.</li><li><b>First VoLTE call</b>It worked, on the one network tested so far.</li><li><b>New Clock, Calendar and Recorder</b>Every action has its own key.</li></ul>
+  <p class="rss"><a href="feed.xml">Get the news as an RSS feed</a></p>
+</div>
+
+<main>
+<section class="lock" id="lock">
+  <canvas id="field" role="img" aria-label="A pony standing in a meadow"></canvas>
+  <div class="face">
+    <p class="clock" id="clock" aria-hidden="true">12:00</p>
+    <h1><span class="st">Android 11 for a flip phone.</span><span class="ro">androin</span></h1>
+    <p class="sub"><span class="st">PonyDroidOS R for the Kyocera GRATINA KYF42.</span><span class="ro">the big droin 11 on the kyf42. 420mb ram on idle. VoLTE. full 64-bit. home screens back to 1.6. 14 games on the lid. no google apps.</span></p>
+    <p class="go"><a class="btn main" href="#get">Download</a><a class="btn" href="#outside">See it running</a></p>
+  </div>
+  <picture class="ro shiny" aria-hidden="true"><source srcset="img/androin.png" media="(prefers-reduced-motion: reduce)"><img src="img/androin.gif" width="260" height="76" alt="" loading="lazy"></picture>
+  <div class="slide" id="slide"><label for="tab">Slide to root</label><input id="tab" type="range" min="0" max="100" value="0" aria-label="Slide to root this page"></div>
+  <button class="back" id="unroot">Unroot this page</button>
+</section>
+
+<p class="note-bar"><b>Still in development.</b> There is no download yet, and it only runs on the KYF42. <a href="#works">See what works</a></p>
+
+<section class="what" id="what">
+  <div class="wrap">
+    <h2><span class="st">What it is.</span><span class="ro">so what is this (・・?)</span></h2>
+    <p class="big">A replacement for the software on one Japanese flip phone. It turns the GRATINA KYF42 into an Android 11 phone you can use entirely with its keys.</p>
+    <dl class="who">
+      <div><dt>Full Android</dt><dd>64-bit Android 11, based on crDroid. It runs normal Android apps.</dd></div>
+      <div><dt>Made for the keypad</dt><dd>Menus, notifications, the camera and the keyboard all work without touching anything.</dd></div>
+      <div><dt>Uses both screens</dt><dd>The one on the lid has its own launcher, apps and 14 games. <a href="#outside">See it running</a></dd></div>
+      <div><dt>No account needed</dt><dd>No Google apps are included, and crDroid's usage statistics have been taken out.</dd></div>
+      <div><dt>Free software</dt><dd>Our own code is under the GPL. No ads, nothing to buy.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="out" id="outside">
+  <div class="wrap">
+    <h2><span class="st">There's a second screen on the lid.</span><span class="ro">the lid has a screen too!! it plays games</span></h2>
+    <p class="big">Close the phone and it keeps going: 46 clocks, 14 games, the camera, song lyrics and more, all run with the one key on the side.</p>
+    <div class="shut"><div class="shell">
+      <i class="knuckle"></i>
+      <div class="glass"><canvas id="panel" width="128" height="36" role="img" aria-label="The outer screen"></canvas></div>
+    </div><button class="side" id="side" aria-label="Side key: show the next one"></button></div>
+    <p class="cap" id="cap" aria-live="polite">Press the key on the side to see the next one.</p>
+    <div class="pick films" id="films" role="group" aria-label="What the outer screen shows"></div>
+    <form id="write"><label for="msg">Write on it</label><input id="msg" maxlength="24" autocomplete="off" placeholder="hello world"></form>
+    <dl class="more">
+      <div><dt>With the lid closed</dt><dd>Take photos and video with a live viewfinder, record sound, play music, use the timer, check the weather and see who's calling.</dd></div>
+      <div><dt>To show off</dt><dd>12 launcher styles, scrolling text, blinkies, a photo of your own, custom icons and fonts, and an animation for plugging in the charger.</dd></div>
+      <div><dt>Played by tilting</dt><dd>Five of the games steer with the phone itself. So does the beer.</dd></div>
+    </dl>
+    <p class="fine">Everything above was drawn by the phone's own software, dot for dot. The camera's subject is a stand-in.</p>
+  </div>
+</section>
+
+<section class="themes" id="themes">
+  <div class="wrap two">
+    <div>
+      <h2><span class="st">Every Android you remember.</span><span class="ro">it has all the androins in it</span></h2>
+      <p class="ro parade" aria-hidden="true"><picture class="ro one" aria-hidden="true"><source srcset="img/androin-solo.png" media="(prefers-reduced-motion: reduce)"><img src="img/androin-solo.gif" width="84" height="76" alt="" loading="lazy"></picture><picture class="ro one" aria-hidden="true"><source srcset="img/androin-solo.png" media="(prefers-reduced-motion: reduce)"><img src="img/androin-fast-solo.gif" width="84" height="76" alt="" loading="lazy"></picture><picture class="ro one" aria-hidden="true"><source srcset="img/androin-solo.png" media="(prefers-reduced-motion: reduce)"><img src="img/androin-solo.gif" width="84" height="76" alt="" loading="lazy"></picture><picture class="ro one" aria-hidden="true"><source srcset="img/androin-solo.png" media="(prefers-reduced-motion: reduce)"><img src="img/androin-fast-solo.gif" width="84" height="76" alt="" loading="lazy"></picture><picture class="ro one" aria-hidden="true"><source srcset="img/androin-solo.png" media="(prefers-reduced-motion: reduce)"><img src="img/androin-solo.gif" width="84" height="76" alt="" loading="lazy"></picture><picture class="ro one" aria-hidden="true"><source srcset="img/androin-solo.png" media="(prefers-reduced-motion: reduce)"><img src="img/androin-fast-solo.gif" width="84" height="76" alt="" loading="lazy"></picture></p>
+      <p class="big">Pick a theme and the whole phone goes with it: icons, status bar, lock screen, home screen and font.</p>
+      <div class="pick" id="pick" role="group" aria-label="Android version"></div>
+      <p>The old home screens are not lookalikes. They were built from Android's own source code for those versions, then taught to use a keypad. Two more themes come from Japanese phones of 2005 and 2010.</p>
+      <p class="ro note">try the number keys on the phone. they're all different ヽ(´▽`)/</p>
+    </div>
+    <div class="phone" id="phone">
+      <div class="lid"><i class="ear"></i><img class="mark" src="img/pony.svg" alt=""><b class="model">KYF42</b><div class="screen"><img id="shot" src="img/gingerbread.webp" width="360" height="640" alt="Home screen in the look of Android 2.3"></div><b class="name">GRATINA</b></div>
+      <div class="hinge"><i></i></div>
+      <div class="base">
+        <div class="nav">
+          <div class="soft"><button data-k="contacts" aria-label="Contacts key"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 5 4 3 5v13c3-1 6-1 9 1 3-2 6-2 9-1V5c-2-1-6-1-9 1zM12 6v13"/></svg></button><button data-k="mail" aria-label="Mail key"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 5l9 10 9-10"/></svg></button></div>
+          <div class="dpad"><button class="up" data-k="up" aria-label="Up"></button><button class="left" id="prev" aria-label="Earlier Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h8v12H4zM8 7h8v13H8z"/></svg></button><button class="right" id="next" aria-label="Later Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h8v12H4zM8 7h8v13H8z"/></svg></button><button class="down" data-k="down" aria-label="Down"></button><button class="ok" data-k="ok" aria-label="OK"></button></div>
+          <div class="soft"><button data-k="camera" aria-label="Camera key"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h5l2-3h6l2 3h5v13H2z"/><circle cx="12" cy="13" r="4"/></svg></button><button data-k="apps" aria-label="Apps key"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5 7h14M5 17h14M12 3C6 8 6 16 12 21M12 3c6 5 6 13 0 18"/></svg><i lang="ja">アプリ</i></button></div>
+        </div>
+        <div class="over" lang="ja" aria-hidden="true"><span>ペア</span><span>メモ</span><span><svg viewBox="0 0 24 24"><path d="M7 5a9 9 0 1 0 10 0M12 2v10"/></svg></span></div>
+        <div class="keys" id="keys"></div>
+        <div class="under" lang="ja" aria-hidden="true">ポインター</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="apps" id="apps">
+  <div class="wrap">
+    <h2><span class="st">Made for keys.</span><span class="ro">no touchscreen, who cares</span></h2>
+    <ul class="list">
+      <li tabindex="0"><b>EquestrianT9</b>One press per letter and it finds the word. You can search the emojis by name.</li>
+      <li tabindex="0"><b>Camera</b>The d-pad turns the mode dial. Close the lid and shoot with the side key.</li>
+      <li tabindex="0"><b>Notifications</b>One key opens them. Read, reply or dismiss without leaving the keypad.</li>
+      <li tabindex="0"><b>Pony Conky</b>Battery, memory, network and time, drawn on the home screen. Change every colour, bar and ring.</li>
+      <li tabindex="0"><b>Pony Pointer</b>A mouse pointer, for apps that insist on being touched.</li>
+      <li tabindex="0"><b>Tweaks</b>Choose what every key does, pressed or held. Or chop twice for the torch.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="works" id="works">
+  <div class="wrap">
+    <h2><span class="st">What works, and what doesn't.</span><span class="ro">ok here's the honest part</span></h2>
+    <dl>
+      <div><dt><i class="lamp on"></i>Works<span class="ro kao">(•̀ᴗ•́)و</span></dt><dd>Calls, texts and mobile data. Wi-Fi, Bluetooth and GPS. Camera, sound and both screens. Every key, the side key and its light.</dd></div>
+      <div><dt><i class="lamp half"></i>Partly<span class="ro kao">(・_・;)</span></dt><dd>VoLTE, which is calling over 4G. It works on the one network it was tested on. On others the phone may need a 3G or 2G signal for calls.</dd></div>
+      <div><dt><i class="lamp"></i>Not yet<span class="ro kao">(－_－) zzZ</span></dt><dd>Wi-Fi calling and automatic brightness. SELinux, a part of Android's protection, is still switched off. It will be on before the first release.</dd></div>
+      <div><dt><i class="lamp none"></i>Never<span class="ro kao">(╥﹏╥)</span></dt><dd>4G on bands other than 1, 3, 17 and 18. The modem doesn't offer more, so coverage in the Americas is poor. Check your network before you buy one.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="ask" id="ask">
+  <div class="wrap">
+    <h2><span class="st">Questions.</span><span class="ro">things people ask (・・?)</span></h2>
+    <div class="qa">
+      <details><summary>Does it come with Google apps?</summary><p>No, and there is no app store built in either. The setup can fetch one for you. microG works too, if you install it.</p></details>
+      <details><summary>Can I go back to Kyocera's software?</summary><p>Yes, if you made a full copy of your own phone first. So make that copy.</p></details>
+      <details><summary>Can I use a microSD card as internal storage?</summary><p>Think about updates first: this phone starts its installer from a special file on another card, so yours has to come out each time. If the card breaks or gets lost, everything on it is gone, because only this phone can read it.</p></details>
+      <details><summary>Where are Kyocera's ringtones and wallpapers?</summary><p>They belong to Kyocera, so they are not included. A small tool can take them from your own copy.</p></details>
+      <details><summary>Is it in my language?</summary><p>It is written in English and can be translated. Help is welcome.</p></details>
+      <details><summary>What happens if it doesn't start?</summary><p>A screen tells you what went wrong and saves the logs, so somebody can help you.</p></details>
+      <details><summary>What does it cost?</summary><p>Nothing. If you want to give something anyway, there is Ko-fi.</p></details>
+      <details><summary>Why ponies?</summary><p>Why not?</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="fin" id="get">
+  <div class="wrap">
+    <h2><span class="st">Almost ready.</span><span class="ro">soon (ᴗ˳ᴗ) zzZ</span></h2>
+    <p class="big">There is no download yet. The first release will be on GitHub, free, for the KYF42 only.</p>
+    <p class="go"><a class="btn" href="feed.xml">Get news by RSS</a></p>
+    <dl class="who plate">
+      <div><dt>Which phone</dt><dd>Only the Kyocera GRATINA KYF42 from au. Installing it on another model can break that phone, even if it looks the same.</dd></div>
+      <div><dt>What you will need</dt><dd>A microSD card, a computer and a USB cable.</dd></div>
+      <div><dt>Before you start</dt><dd>Make a full copy of your phone's memory. It holds your IMEI and the radio's calibration, and nobody can give you those back. Keep the copy private.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="help" id="help">
+  <div class="wrap">
+    <h2><span class="st">Help out.</span><span class="ro">wanna help? (*´▽`*)</span></h2>
+    <dl class="who">
+      <div><dt>Test it</dt><dd>Once there is a download: if you have a KYF42, tell us how calls and VoLTE behave on your network.</dd></div>
+      <div><dt>Translate it</dt><dd>The system and its apps are written in English and ready to be translated.</dd></div>
+      <div><dt>Work on the code</dt><dd>The code becomes public together with the first release. Fixes and ideas are welcome from then on.</dd></div>
+      <div><dt>Give something</dt><dd>PonyDroidOS stays free. Ko-fi is there if you want to support the work.</dd></div>
+    </dl>
+    <p class="go"><a class="btn" href="https://ko-fi.com/jecka22lr">Support it on Ko-fi</a></p>
+  </div>
+</section>
+
+<section class="thanks" id="thanks">
+  <div class="wrap">
+    <h2><span class="st">Made by many.</span><span class="ro">thank you all so much (´;ω;`)</span></h2>
+    <p class="big">PonyDroidOS R is made by Jecka, with AI assistance, on top of the work of a lot of other people.</p>
+    <dl class="who">
+      <div><dt>The system</dt><dd>crDroid, LineageOS and the Android Open Source Project, which also made the old home screens</dd></div>
+      <div><dt>Pony artwork</dt><dd>Coffixinie</dd></div>
+      <div><dt>Open Camera</dt><dd>Mark Harman</dd></div>
+      <div><dt>Traditional T9</dt><dd>Dimo Karaivanov and contributors, the base of EquestrianT9</dd></div>
+      <div><dt>C9</dt><dd>Austin Auyeung, the base of Pony Pointer</dd></div>
+      <div><dt>kyf42-subdisplay</dt><dd>StarX-2401, for the outer screen</dd></div>
+    </dl>
+    <p class="small">Our own code is free software under the GPL, version 3 or later. EquestrianT9, Pony Pointer and the camera are changed versions: please report problems with them to us, not to the original authors. Not affiliated with Kyocera, KDDI or Google. The Android robot is modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>.</p>
+  </div>
+</section>
+</main>
+
+<dialog id="su" aria-labelledby="sut">
+  <p class="t" id="sut">Superuser request</p>
+  <div class="b"><p>The following page is requesting superuser access:</p><p>Page: <b>PonyDroidOS R</b><br>Request: <b>fun</b><br>Command: <b>/system/bin/kaomoji</b></p></div>
+  <div class="k"><button id="yes">Allow</button><button id="nope">Deny</button></div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="root.js"></script>
+<script src="hyper.js"></script>
+</body>
+</html>
