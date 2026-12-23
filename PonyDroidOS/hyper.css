@@ -42,3 +42,4 @@
 /* the slider and the way back are centred in the space the Japanese strip leaves */
 .hyper{--strip:clamp(44px,5.4vw,84px)}@media (max-width:820px){.hyper{--strip:34px}}
 .hyper .slide,.hyper .back{left:calc(50% - var(--strip) / 2)}.hyper .slide{width:min(560px,calc(100% - var(--strip) - 40px))}
+.hyper .lock .face{top:auto;padding-top:calc(36px + 3vh)}
